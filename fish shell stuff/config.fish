@@ -75,6 +75,7 @@ abbr -a !! --position anywhere --function last_history_item
 # zsh chpwd function but in fish
 function my_chpwd --on-variable PWD
   echo "changed to $PWD"
+  lsd -Al --group-directories-first --header --blocks name,date,size,permission,user
 end
 
 # bind redo to ctrl+shift+z
@@ -100,6 +101,9 @@ set -gx _ZO_EXCLUDE_DIRS /tmp /var /proc /sys /node_modules .git /dist /build
 
 # set a database aging limit, my defaults gonna be 1 year
 set -gx _ZO_MAXAGE 365
+
+# enable fast package counting for pfetch-rs
+set -gx PF_FAST_PKG_COUNT 1
 
 ### unix to rust commands ###
 
