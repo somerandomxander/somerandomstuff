@@ -1,0 +1,4 @@
+### A few changed defaults personally tailored for me ###
+
+auto_restart: true
+max_regex_buffer_size: 50
