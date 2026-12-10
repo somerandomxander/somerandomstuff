@@ -15,3 +15,5 @@ bits and beebs' "Fish Shell Tips & Tricks" blog post, I took a few functions fro
 # 📁 Other files
 
 `tlrc-config.toml` - my config for [tlrc](https://github.com/tldr-pages/tlrc), a fast tldr client written in Rust
+
+`typo_abbrs.fish` - some abbrs to correct common typos (e.g., `sl` instead of `ls`)
