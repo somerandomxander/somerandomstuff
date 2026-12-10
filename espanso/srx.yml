@@ -1,0 +1,71 @@
+### My espanso matches (by somerandomxander)
+
+matches:
+  - trigger: ":yt"
+    replace: "https://youtube.com/@somerandomxander"
+
+  - trigger: ":reddit"
+    replace: "https://reddit.com/user/somerandomxander"
+
+  - trigger: ":bsky"
+    replace: "https://bsky.app/profile/somerandomxander.bsky.social"
+
+  - trigger: ":gh"
+    replace: "https://github.com/somerandomxander"
+
+  - trigger: ":rbx"
+    replace: "https://roblox.com"
+
+  - trigger: ":lt"
+    replace: "https://linktr.ee/somerandomxander"
+
+  - trigger: ":bbref"
+    replace: "https://basketball-reference.com"
+
+  - trigger: ":wp"
+    replace: "https://en.wikipedia.org"
+
+  - trigger: ":gg"
+    replace: "https://gemini.google.com"
+
+  - trigger: ":dc"
+    replace: "https://discord.com"
+
+  - trigger: ":repo"
+    replace: "https://github.com/somerandomxander/somerandomstuff"
+
+  - trigger: ":gd"
+    replace: "https://docs.google.com"
+
+  - trigger: ":gs"
+    replace: "https://sheets.google.com"
+
+  - trigger: ":gc"
+    replace: "https://classroom.google.com"
+
+  - trigger: ":sb"
+    replace: "https://socialblade.com"
+
+  - trigger: ":nba"
+    replace: "https://reddit.com/r/NBA"
+
+  - trigger: ":nbatalk"
+    replace: "https://reddit.com/r/NBATalk"
+
+  - trigger: ":la"
+    replace: "https://www.reddit.com/user/somerandomxander/m/linux_apps/new/"
+
+  - trigger: ":g"
+    replace: "https://google.com"
+
+  - trigger: ":ac"
+    replace: "about:config"
+
+  - trigger: ":as"
+    replace: "about:settings"
+
+  - trigger: ":wordle"
+    replace: "https://nytimes.com/wordle"
+
+  - trigger: ":cxt"
+    replace: "https://contexto.me"
