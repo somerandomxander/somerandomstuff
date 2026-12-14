@@ -69,3 +69,21 @@ matches:
 
   - trigger: ":cxt"
     replace: "https://contexto.me"
+
+  - trigger: ":cls"
+    replace: "/clear"
+
+  - trigger: ":tp"
+    replace: "/teleport theogSRX5118"
+
+  - trigger: ":item"
+    replace: "/give theogSRX5118"
+
+  - trigger: ":ns"
+    replace: "/give theogSRX5118 netherite_sword"
+
+  - trigger: ":vex"
+    replace: "/summon vex"
+
+  - trigger: ":sp"
+    replace: "https://open.spotify.com"
