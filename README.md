@@ -1,6 +1,9 @@
 # 🐈‍⬛ somerandomstuff
 
-**This is the repo where I store my configs and files that I personally use (also for system optimization in some cases).** Expect a LOT of changes here especially because I have come back to working on this
-after a several month long hiatus.
+**This repo contains my custom configs for my system & apps that I use, live wallpapers, backups, and some [Catppuccin](https://catppuccin.com) in between :D** If you're curious about my setup, this is the repo you're looking for.
 
-In here you'll find some cool things like live wallpapers that I made in Canva :)
+## somerandominfo, I guess
+
+My main PC (which is custom built) has a Ryzen 9 9950X3D with 32 gigs of DDR5 memory and a Intel Arc B570. I use Fedora Linux as my main operating system as of December 2026, although I have distrohopped quite a lot in the past.
+
+I use KDE Plasma as my default desktop.
