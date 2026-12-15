@@ -6,4 +6,4 @@
 
 My main PC (which is custom built) has a Ryzen 9 9950X3D with 32 gigs of DDR5 memory and a Intel Arc B570. I use Fedora Linux as my main operating system as of December 2026, although I have distrohopped quite a lot in the past.
 
-I use KDE Plasma as my default desktop.
+I use KDE Plasma as my default desktop. The variant of Catppuccin that I use is Mocha Teal.
