@@ -159,7 +159,7 @@ abbr -a xdg-open handlr
 alias ls="lsd -Al --group-directories-first --header --blocks name,date,size,permission,user"
 alias cat="bat --theme='Catppuccin Mocha'"
 alias zed="flatpak run dev.zed.Zed-Preview"
-alias flatpak="rpak"
+alias flatpak="RPAK_JOBS=16 rpak"
 
 ### shortcuts ###
 
