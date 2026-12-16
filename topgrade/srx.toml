@@ -32,8 +32,8 @@ show_distribution_summary = false
 
 # Custom commands
 [commands]
-"rpak" = "rpak self-update"
-"Flow" = "update-flow"
+"rpak self-update" = "rpak self-update"
+"Flow Self-Update" = "update-flow"
 
 [linux]
 redhat_distro_sync = true
