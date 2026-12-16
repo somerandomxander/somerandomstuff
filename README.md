@@ -1,6 +1,8 @@
 # 🐈‍⬛ somerandomstuff
 
-**This repo contains my custom configs for my system & apps that I use, live wallpapers, backups, assets, and some [Catppuccin](https://catppuccin.com) in between :D** If you're curious about my setup, this is the repo you're looking for.
+**This repo contains my custom configs for my system & apps that I use, live wallpapers, backups, assets, and some [Catppuccin](https://catppuccin.com) in between :D** 
+
+If you're curious about my setup, this is the repo you're looking for.
 
 ## somerandominfo, I guess
 
