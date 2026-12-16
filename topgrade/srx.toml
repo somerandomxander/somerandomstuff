@@ -1,0 +1,45 @@
+[misc]
+pre_sudo = true
+sudo_loop = true
+sudo_loop_interval = 120
+
+# Disable specific steps - same options as the command line flag
+disable = ["gear_lever"]
+
+# Don't ask for confirmations (no default value)
+assume_yes = true
+
+# Cleanup temporary or old files (default: false)
+cleanup = true
+
+# When to send a notification at the end of a run
+# (default: "always", allowed values: "always", "never", "on_failure")
+notify_end = "never"
+
+# Extra tracing filter directives
+# These are prepended to the `--log-filter` argument
+# See: https://docs.rs/tracing-subscriber/latest/tracing_subscriber/filter/struct.EnvFilter.html#directives
+log_filters = ["warn"]
+
+# Whether to show a distribution-specific summary if applicable, e.g. listing
+# Pacman backup configuration files (*.pacsave and *.pacnew)
+# (default: true)
+show_distribution_summary = false
+
+# Commands to run before anything
+[pre_commands]
+"Journal Vacuuming" = "sudo journalctl --vacuum-size=1B"
+
+# Custom commands
+[commands]
+"rpak" = "rpak self-update"
+"Flow" = "update-flow"
+
+[linux]
+redhat_distro_sync = true
+
+[git]
+max_concurrency = 8
+
+[cargo]
+git = true
