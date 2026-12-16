@@ -4,7 +4,7 @@ sudo_loop = true
 sudo_loop_interval = 120
 
 # Disable specific steps - same options as the command line flag
-disable = ["gear_lever"]
+disable = ["gearlever"]
 
 # Don't ask for confirmations (no default value)
 assume_yes = true
