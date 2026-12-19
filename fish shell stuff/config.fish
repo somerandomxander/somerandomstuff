@@ -35,8 +35,11 @@ fish_add_path -g /home/somerandomxander/go/bin
 
 ### plugins ###
 
-# init starship
-starship init fish | source
+# init prmt
+function fish_prompt
+    set -l last_status $status
+    prmt --code $last_status '{path:#94e2d5.bold:initials} {git:#cba6f7:full:󰊢 } {rust:#fab387:s:🦀 }{node:#a6e3a1:m:⬢ }\n{ok:#a6e3a1.bold:❯}{fail:#f38ba8.bold:code:✗ } '
+end
 
 # init zoxide
 zoxide init fish --cmd cd | source
