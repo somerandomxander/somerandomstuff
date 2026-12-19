@@ -1,1 +1,2 @@
-This is my config for [**Termy**](https://termy.sh), which is written in GPUI and Rust
+> [!WARNING]
+> **Termy no longer uses config.txt.** My Termy config here (`config.txt`) is for 1.0.x. The new rewrite (1.5.x) uses config.toml. I'll make a 1.5.x config soon!
