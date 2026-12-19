@@ -15,12 +15,12 @@ set -g fish_autosuggestion_enabled 0
 
 ### defaults ###
 
-# set default editor to fresh-editor
-set -gx EDITOR fresh
-set -gx VISUAL fresh
+# set default editor to flow control
+set -gx EDITOR flow
+set -gx VISUAL flow
 
-# set default pagers to moor and bat
-set -gx PAGER moor
+# set default pagers to page and bat
+set -gx PAGER page
 set -gx MANPAGER "sh -c 'col -bx | bat -l man -p'"
 set -gx MANROFFOPT "-c"
 
@@ -41,8 +41,16 @@ function fish_prompt
     prmt --code $last_status '{path:#94e2d5.bold:initials} {git:#cba6f7:full:󰊢 } {rust:#fab387:s:🦀 }{node:#a6e3a1:m:⬢ }\n{ok:#a6e3a1.bold:❯}{fail:#f38ba8.bold:code:✗ } '
 end
 
-# init zoxide
-zoxide init fish --cmd cd | source
+# init jumpy
+jumpy completions fish | source
+
+# init fast-jump
+function fj --description "Fuzzy jump to a directory using fast-jump"
+    set -l target_dir (command fj $argv)
+    if test $status -eq 0 -a -n "$target_dir" -a -d "$target_dir"
+        builtin cd -- "$target_dir"
+    end
+end
 
 # init pay-respects
 pay-respects fish --alias | source
@@ -96,8 +104,10 @@ end
 
 ### variables ###
 
-# disable ai in pay-respects
+# for pay-respects
 set -gx _PR_AI_DISABLE 1
+set -gx _PR_NO_DESPERATE 1
+set -gx _PR_PACKAGE_MANAGER ""
 
 # exclude dirs we dont want so we protect zoxide from crashing out
 set -gx _ZO_EXCLUDE_DIRS /tmp /var /proc /sys /node_modules .git /dist /build
