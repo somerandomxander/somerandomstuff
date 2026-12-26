@@ -214,6 +214,15 @@ abbr -a grubview 'bat /etc/default/grub'
 abbr -a sysctledit 'sudo-rs fresh /etc/sysctl.d/99-srx.conf'
 abbr -a sysctlview 'bat /etc/sysctl.d/99-srx.conf'
 
+### interactive ###
+
+# setup typo abbrs to prevent common typos from making me miss the correct command
+# also init homebrew
+if status is-interactive
+	setup_typo_abbrs
+	/home/linuxbrew/.linuxbrew/bin/brew shellenv fish | source
+end
+
 ### credits ###
 
 # u/_mattmc3_ for shebang function
