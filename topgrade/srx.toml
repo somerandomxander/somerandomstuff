@@ -37,6 +37,7 @@ show_distribution_summary = false
 
 [linux]
 redhat_distro_sync = true
+dnf_arguments = "--refresh"
 
 [git]
 max_concurrency = 8
