@@ -109,6 +109,15 @@ set -gx _PR_AI_DISABLE 1
 set -gx _PR_NO_DESPERATE 1
 set -gx _PR_PACKAGE_MANAGER ""
 
+# for homebrew
+set -gx HOMEBREW_NO_ANALYTICS 1
+set -gx HOMEBREW_NO_INSTALL_CLEANUP 0 
+set -gx HOMEBREW_NO_ENV_HINTS 1
+set -gx HOMEBREW_CLEANUP_MAX_AGE_DAYS 7
+set -gx HOMEBREW_MAKE_JOBS 16
+set -gx HOMEBREW_DOWNLOAD_CONCURRENCY 16
+set -gx HOMEBREW_CURL_ENTRIES 5
+
 # exclude dirs we dont want so we protect zoxide from crashing out
 set -gx _ZO_EXCLUDE_DIRS /tmp /var /proc /sys /node_modules .git /dist /build
 
