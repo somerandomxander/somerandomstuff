@@ -1,8 +1,14 @@
-# 🐈‍⬛ somerandomstuff
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="somerandomstuff-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="somerandomstuff-light.png">
+    <img alt="somerandomstuff logo" src="somerandomstuff-light.png">
+  </picture>
+</p>
 
-**This repo contains my custom configs for my system & apps that I use, live wallpapers, backups, assets, and some [Catppuccin](https://catppuccin.com) in between :D** 
+<h3 align="center">This repo contains my custom configs for my system & apps that I use, my live wallpapers (made with Canva), backups, assets, and some Catppuccin in between :D</h3>
 
-If you're curious about my setup, this is the repo you're looking for.
+<p align="center">If you're curious about my setup, then this is the repo you're looking for</p>
 
 ## somerandominfo, I guess
 
