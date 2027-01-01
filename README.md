@@ -18,6 +18,9 @@ I use KDE Plasma as my default desktop. The variant of Catppuccin that I use is 
 
 [Kdenlive](https://kdenlive.org) is my video editor; I've been maining it ever since I started my channel.
 
+**Keyboard: Corsair K70 Core**
+**Mouse: SteelSeries Aerox 3**
+
 ## Also...
 
 Check out the `old-configs` branch if you wanna see my past configs that I no longer use.
